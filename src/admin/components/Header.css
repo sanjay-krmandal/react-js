@@ -1,0 +1,116 @@
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 4px 4px 22px;
+}
+
+.admin-header__eyebrow {
+  margin: 0 0 6px;
+  color: #7f63da;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.admin-header h1 {
+  margin: 0;
+  color: #271b55;
+  font-size: 34px;
+  line-height: 1.05;
+}
+
+.admin-header span {
+  display: block;
+  margin-top: 8px;
+  color: #6f6a88;
+  font-size: 14px;
+}
+
+.admin-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.admin-header__chip,
+.admin-header__icon-button,
+.admin-header__profile {
+  border: 1px solid #ece7fb;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 20px rgba(42, 17, 89, 0.06);
+}
+
+.admin-header__chip {
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 14px;
+  color: #5c5590;
+}
+
+.admin-header__icon-button {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+}
+
+.admin-header__icon-button span {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: #7a4cf5;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.admin-header__profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 54px;
+  padding: 0 14px 0 8px;
+  border-radius: 18px;
+}
+
+.admin-header__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg, #f2c28c, #d16b50);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.admin-header__profile strong {
+  display: block;
+  color: #2f245d;
+  font-size: 13px;
+}
+
+.admin-header__profile small {
+  color: #7d7599;
+}
+
+@media (max-width: 900px) {
+  .admin-header {
+    flex-direction: column;
+  }
+
+  .admin-header__actions {
+    justify-content: flex-start;
+  }
+}
